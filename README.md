@@ -1,11 +1,11 @@
 # Assignment 3: Continuous EDA
 
 ## Overview
-This is the third required programming assignment for SEIS-631: Data Preparation and Analysis. You will continue working with the Craigslist car listings dataset, this time focusing on **numerical variables** and the tools for exploring them: distributions, summary statistics, visualizations, and transformations.
+This is the third programming assignment for SEIS-631: Data Preparation and Analysis. You will continue working with the Craigslist car listings dataset, this time focusing on **numerical variables** and the tools for exploring them: distributions, summary statistics, visualizations, and transformations.
 
 A key feature of this assignment is that you will choose a **second make/model** to study alongside the Ford F-150 and compare them throughout the assignment.
 
-This assignment is designed to take about 2–3 hours.
+This assignment is designed to take about 2–3 hours. This assignment is a "choice" assignment. It is not required, but can count toward your contracts. 
 
 ### What does successful work look like?
 
